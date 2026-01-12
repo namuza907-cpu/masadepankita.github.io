@@ -1,0 +1,8 @@
+[plus.html](https://github.com/user-attachments/files/24568853/plus.html)
+[style.css](https://github.com/user-attachments/files/24568854/style.css)[index.html](https://github.com/user-attachments/files/24568857/index.html)
+![GAMBAR 4](https://github.com/user-attachments/assets/a430eac5-b73b-4c0d-bcde-b493d2290c74)
+![GAMBAR 3](https://github.com/user-attachments/assets/57471bee-07a5-4c1d-af4b-e404c1b01c41)
+![GAMBAR 2](https://github.com/user-attachments/assets/2a1fdf46-94c7-4121-8b84-3bb85795d3f2)
+![GAMBAR 1](https://github.com/user-attachments/assets/792d9642-f331-4bcf-89a2-c6d8d97ff725)
+[contact.html](https://github.com/user-attachments/files/24568856/contact.html)
+[about.html](https://github.com/user-attachments/files/24568855/about.html)
